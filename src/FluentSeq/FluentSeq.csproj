@@ -39,7 +39,7 @@
 
     <ItemGroup>
       <PackageReference Include="IegTools.Extensions" Version="0.2.0" />
-      <PackageReference Include="JetBrains.Annotations" Version="2025.2.4" />
+      <PackageReference Include="JetBrains.Annotations" Version="2026.2.0" />
     </ItemGroup>
 
     <PropertyGroup>
@@ -52,7 +52,7 @@
     </ItemGroup>
     
     <ItemGroup Condition="'$(LatestFrameworks)' != '' And $(LatestFrameworks.Contains('$(TargetFramework)'))">
-        <PackageReference Include="FluentValidation" Version="12.1.1" />
+        <PackageReference Include="FluentValidation" Version="12.2.0" />
     </ItemGroup>
     
     <ItemGroup>
