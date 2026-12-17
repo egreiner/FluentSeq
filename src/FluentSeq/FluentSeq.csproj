@@ -20,7 +20,7 @@
         
 
         <PackageId>IegTools.FluentSequencer</PackageId>
-        <PackageReleaseNotes>cleanup readme, add/remove frameworks, minor package improvements</PackageReleaseNotes>
+        <PackageReleaseNotes>cleanup readme, add/remove frameworks, minor package improvements, update NuGet packages</PackageReleaseNotes>
         <PackageProjectUrl>https://codeberg.org/egreiner/FluentSeq</PackageProjectUrl>
 
         <Company>ieg Systems</Company>
