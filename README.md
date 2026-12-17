@@ -12,11 +12,12 @@ The NuGet package has been renamed to IegTools.FluentSequencer, internally every
 FluentSeq provides a fluent interface for creating easy-to-read sequences, 
 eliminating the need for lengthy if-else statements.  
 The library is written in C# 13 and multi-targets
-- .NET Standard 2.0
-- .NET Standard 2.1
 - .NET 8.0
-- .NET 9.0
-- .NET 10.0
+- .NET Standard 2.0
+- removed .NET Standard 2.1 in v4.0.0
+- added .NET 9.0  in v4.0.0
+- added .NET 10.0 in v4.0.0
+- added .NET 11.0 in v4.0.0
 
 The library allows you to configure:  
 
@@ -25,7 +26,7 @@ The library allows you to configure:
 - Actions that can be executed on State-Entry, State-Exit, or WhileInState    
 - Validate a sequence on build to avoid misconfigurations (missing states, triggers, etc.)  
 
-The Test coverage for .NET 8.0, .NET 9.0, and .NET 10.0 is greater than 95%  
+Test coverage is greater than 95%  
 
 
 # Table of Contents

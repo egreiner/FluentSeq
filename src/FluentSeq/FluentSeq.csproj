@@ -1,36 +1,36 @@
 ﻿<Project Sdk="Microsoft.NET.Sdk">
     <PropertyGroup>
-        <TargetFrameworks>net8.0;net9.0;net10.0;netstandard2.0;netstandard2.1</TargetFrameworks>
+        <TargetFrameworks>net8.0;net9.0;net10.0;net11.0;netstandard2.0</TargetFrameworks>
         <ImplicitUsings>enable</ImplicitUsings>
         <Nullable>enable</Nullable>
-        <IsPackable>true</IsPackable>
 
-        <LangVersion>latestmajor</LangVersion>
+        <LangVersion>latest</LangVersion>
         <NeutralLanguage>en</NeutralLanguage>
-
-        <RepositoryType>git</RepositoryType>
         <UserSecretsId>940bf605-ef83-43f5-9f75-715291de7535</UserSecretsId>
         <GenerateDocumentationFile>True</GenerateDocumentationFile>
 
-        <PackageId>IegTools.FluentSequencer</PackageId>
         <Title>IegTools.FluentSequencer</Title>
-        <Version>2.1.1</Version>
-        <PackageReleaseNotes>Rename NuGet package from FluentSeq to IegTools.FluentSequencer</PackageReleaseNotes>
+        <Version>5.0.0-alpha1</Version>
+
+        <IsPackable>true</IsPackable>
+        <GeneratePackageOnBuild>true</GeneratePackageOnBuild>
+        
+        <RepositoryType>git</RepositoryType>
+        <RepositoryUrl>https://codeberg.org/egreiner/FluentSeq</RepositoryUrl>
+        
+
+        <PackageId>IegTools.FluentSequencer</PackageId>
+        <PackageReleaseNotes>cleanup readme, add/remove frameworks, minor package improvements</PackageReleaseNotes>
+        <PackageProjectUrl>https://codeberg.org/egreiner/FluentSeq</PackageProjectUrl>
 
         <Company>ieg Systems</Company>
         <Authors>Ing. Ernst Greiner</Authors>
-        <Copyright>(c) 2026 ieg Systems - Ing. Ernst Greiner</Copyright>
+        <Copyright>(c) 2027 ieg Systems - Ing. Ernst Greiner</Copyright>
 
-        <Description>
-            FluentSeq provides a fluent interface for creating easy-to-read sequences, eliminating the need for lengthy if-else statements.  
-            Successor of IegTools.Sequencer, now with a new architecture based on states instead of transactions.
-        </Description>
+        <Description>FluentSeq provides a fluent interface for creating easy-to-read sequences, eliminating the need for lengthy if-else statements. Successor of IegTools.Sequencer, now with a new architecture based on states instead of transactions.</Description>
 
         <PackageTags>sequence, sequencer, state-machine, state-engine, finite-state-machine, fsm, finite-state-automation, fsa</PackageTags>
 
-        <RepositoryUrl>https://codeberg.org/egreiner/FluentSeq</RepositoryUrl>
-        <PackageProjectUrl>https://codeberg.org/egreiner/FluentSeq</PackageProjectUrl>
-        <PackageReadme>https://codeberg.org/egreiner/FluentSeq#readme</PackageReadme>
         <PackageReadmeFile>docs\README.md</PackageReadmeFile>
         <PackageLicenseFile>docs\LICENSE.txt</PackageLicenseFile>
         <PackageIcon>docs\icon2.png</PackageIcon>
@@ -58,20 +58,20 @@
     <ItemGroup>
         <None Include="..\..\images\icon2.png">
             <Pack>True</Pack>
-            <PackagePath>docs</PackagePath>
+            <PackagePath>docs\</PackagePath>
             <Link>icon2.png</Link>
         </None>
 
         <None Include="..\..\README.md">
             <Pack>true</Pack>
-            <PackagePath>docs</PackagePath>
+            <PackagePath>docs\</PackagePath>
             <Link>README.md</Link>
             <CopyToOutputDirectory>Always</CopyToOutputDirectory>
         </None>
 
         <None Include="..\..\LICENSE.txt">
             <Pack>true</Pack>
-            <PackagePath>docs</PackagePath>
+            <PackagePath>docs\</PackagePath>
             <Link>LICENSE.txt</Link>
             <CopyToOutputDirectory>Always</CopyToOutputDirectory>
         </None>
