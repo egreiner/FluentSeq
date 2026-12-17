@@ -29,7 +29,7 @@ jobs:
         if: false # temporarily disable this step, there is more to be done here that this will work
   
       - name: Test net8.0
-        run: dotnet test FluentSeq.slnx --configuration Release --framework net8.0 --no-restore --verbosity normal --property:TestingPlatformDotnetTestSupport=true
+        run: dotnet test FluentSeq.slnx --configuration Release --framework net8.0 --no-restore --verbosity normal
 
       - name: Test net9.0
         run: dotnet test FluentSeq.slnx --configuration Release --framework net9.0 --no-restore --verbosity normal --property:TestingPlatformDotnetTestSupport=true
