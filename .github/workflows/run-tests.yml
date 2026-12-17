@@ -28,5 +28,14 @@ jobs:
         run: dotnet tool install --global dotnet-analyzer && dotnet-analyzer analyze src
         if: false # temporarily disable this step, there is more to be done here that this will work
   
-      - name: Test project
-        run: dotnet test --configuration Release --no-build --verbosity normal 
+      - name: Test net8.0
+        run: dotnet test FluentSeq.slnx --configuration Release --framework net8.0 --no-restore --verbosity normal --property:TestingPlatformDotnetTestSupport=true
+
+      - name: Test net9.0
+        run: dotnet test FluentSeq.slnx --configuration Release --framework net9.0 --no-restore --verbosity normal --property:TestingPlatformDotnetTestSupport=true
+
+      - name: Test net10.0
+        run: dotnet test FluentSeq.slnx --configuration Release --framework net10.0 --no-restore --verbosity normal --property:TestingPlatformDotnetTestSupport=true
+
+      - name: Test net11.0
+        run: dotnet test FluentSeq.slnx --configuration Release --framework net11.0 --no-restore --verbosity normal --property:TestingPlatformDotnetTestSupport=true
