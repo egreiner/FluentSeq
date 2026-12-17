@@ -34,6 +34,7 @@ jobs:
 
       - name: Test net9.0
         run: dotnet test FluentSeq.slnx --configuration Release --framework net9.0 --no-restore --verbosity normal --property:TestingPlatformDotnetTestSupport=true
+        if: false # test in .net 9.0 do not run anymore with Microsoft.Testing.Platform on .NET 10 SDK and later
 
       - name: Test net10.0
         run: dotnet test FluentSeq.slnx --configuration Release --framework net10.0 --no-restore --verbosity normal --property:TestingPlatformDotnetTestSupport=true
