@@ -31,9 +31,9 @@
 
         <PackageTags>sequence, sequencer, state-machine, state-engine, finite-state-machine, fsm, finite-state-automation, fsa</PackageTags>
 
-        <PackageReadmeFile>docs\README.md</PackageReadmeFile>
-        <PackageLicenseFile>docs\LICENSE.txt</PackageLicenseFile>
-        <PackageIcon>docs\icon2.png</PackageIcon>
+        <PackageReadmeFile>docs/README.md</PackageReadmeFile>
+        <PackageLicenseFile>docs/LICENSE.txt</PackageLicenseFile>
+        <PackageIcon>docs/icon2.png</PackageIcon>
 
     </PropertyGroup>
 
@@ -58,20 +58,20 @@
     <ItemGroup>
         <None Include="..\..\images\icon2.png">
             <Pack>True</Pack>
-            <PackagePath>docs\</PackagePath>
+            <PackagePath>docs/</PackagePath>
             <Link>icon2.png</Link>
         </None>
 
         <None Include="..\..\README.md">
             <Pack>true</Pack>
-            <PackagePath>docs\</PackagePath>
+            <PackagePath>docs/</PackagePath>
             <Link>README.md</Link>
             <CopyToOutputDirectory>Always</CopyToOutputDirectory>
         </None>
 
         <None Include="..\..\LICENSE.txt">
             <Pack>true</Pack>
-            <PackagePath>docs\</PackagePath>
+            <PackagePath>docs/</PackagePath>
             <Link>LICENSE.txt</Link>
             <CopyToOutputDirectory>Always</CopyToOutputDirectory>
         </None>
