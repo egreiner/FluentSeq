@@ -13,11 +13,12 @@ FluentSeq provides a fluent interface for creating easy-to-read sequences,
 eliminating the need for lengthy if-else statements.  
 The library is written in C# 13 and multi-targets
 - .NET 8.0
+- .NET 9.0  
+- .NET 10.0 
+- .NET 11.0
 - .NET Standard 2.0
-- removed .NET Standard 2.1 in v4.0.0
-- added .NET 9.0  in v4.0.0
-- added .NET 10.0 in v4.0.0
-- added .NET 11.0 in v4.0.0
+- removed .NET Standard 2.1 in v5.0.0
+
 
 The library allows you to configure:  
 
