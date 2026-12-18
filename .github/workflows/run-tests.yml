@@ -35,7 +35,7 @@ jobs:
       - name: Test
         run: >
           dotnet test
-          FluentSeq.slnx
+          ./FluentSeq/tests/IntegrationTestsFluentSeq/IntegrationTestsFluentSeq.csproj
           --configuration Release
           --verbosity normal
           --framework ${{ matrix.framework }}
