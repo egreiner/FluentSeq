@@ -2,11 +2,15 @@
 
     <PropertyGroup>
         <TargetFrameworks>net8.0;net9.0;net10.0;net11.0</TargetFrameworks>
+        <OutputType>Exe</OutputType>
         <ImplicitUsings>enable</ImplicitUsings>
         <Nullable>enable</Nullable>
         <LangVersion>latest</LangVersion>
         <AssemblyName>IntegrationTestsFluentSeq</AssemblyName>
         <RootNamespace>IntegrationTestsFluentSeq</RootNamespace>
+
+        <!-- Required for .NET 8 and 9 SDK -->
+        <TestingPlatformDotnetTestSupport>true</TestingPlatformDotnetTestSupport>
     </PropertyGroup>
     
     <ItemGroup>
@@ -14,7 +18,7 @@
     </ItemGroup>
 
     <ItemGroup>
-      <PackageReference Include="Shouldly" Version="4.3.0" />
+        <PackageReference Include="Shouldly" Version="4.3.0" />
         <PackageReference Include="Microsoft.NET.Test.Sdk" Version="18.13.0" />
         <PackageReference Include="xunit.v3" Version="4.0.4" />
     </ItemGroup>
