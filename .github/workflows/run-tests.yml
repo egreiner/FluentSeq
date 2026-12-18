@@ -5,34 +5,38 @@ on: [workflow_dispatch, push]
 permissions:
   contents: read
 
+
 jobs:
   test:
-    name: Test ${{ matrix.framework }}
     runs-on: ubuntu-latest
 
     strategy:
       fail-fast: false
       matrix:
-        include:
-          - framework: net8.0
-            runtime: 8.0.x
-          - framework: net9.0
-            runtime: 9.0.x
-          - framework: net10.0
-            runtime: 10.0.x
-          - framework: net11.0
-            runtime: 11.0.x
+        framework:
+          - net8.0
+          - net9.0
+          - net10.0
+          - net11.0
+
+    name: Test ${{ matrix.framework }}
 
     steps:
-      - name: Checkout
-        uses: actions/checkout@v6
+      - uses: actions/checkout@v6
 
-      - name: Setup .NET
+      - name: Setup .NET SDKs
         uses: actions/setup-dotnet@v6
         with:
-          dotnet-version: ${{ matrix.runtime }}
+          dotnet-version: |
+            8.0.x
+            9.0.x
+            10.0.x
+            11.0.x
 
-      - name: Test
+      - name: Check SDK
+        run: dotnet --version
+         
+      - name: Test ${{ matrix.framework }}
         run: >
           dotnet test
           ./tests/IntegrationTestsFluentSeq/IntegrationTestsFluentSeq.csproj

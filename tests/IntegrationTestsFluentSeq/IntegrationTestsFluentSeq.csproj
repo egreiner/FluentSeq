@@ -8,9 +8,6 @@
         <LangVersion>latest</LangVersion>
         <AssemblyName>IntegrationTestsFluentSeq</AssemblyName>
         <RootNamespace>IntegrationTestsFluentSeq</RootNamespace>
-
-        <!-- Required for .NET 8 and 9 SDK -->
-        <TestingPlatformDotnetTestSupport>true</TestingPlatformDotnetTestSupport>
     </PropertyGroup>
     
     <ItemGroup>

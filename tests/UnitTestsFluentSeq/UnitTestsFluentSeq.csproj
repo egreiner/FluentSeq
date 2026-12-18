@@ -7,9 +7,6 @@
         <LangVersion>latest</LangVersion>
         <AssemblyName>UnitTestsFluentSeq</AssemblyName>
         <RootNamespace>UnitTestsFluentSeq</RootNamespace>
-
-        <!-- Required for .NET 8 and 9 SDK -->
-        <TestingPlatformDotnetTestSupport>true</TestingPlatformDotnetTestSupport>
     </PropertyGroup>
 
     <ItemGroup>
