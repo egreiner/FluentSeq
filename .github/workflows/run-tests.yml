@@ -36,7 +36,7 @@ jobs:
         run: dotnet --version
          
       - name: Test ${{ matrix.framework }}
-        run: >
+        run: |
           dotnet test
           ./tests/UnitTestsFluentSeq/UnitTestsFluentSeq.csproj
           --configuration Release

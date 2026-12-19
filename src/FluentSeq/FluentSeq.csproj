@@ -7,7 +7,6 @@
         <LangVersion>latest</LangVersion>
         <NeutralLanguage>en</NeutralLanguage>
         <UserSecretsId>940bf605-ef83-43f5-9f75-715291de7535</UserSecretsId>
-        <GenerateDocumentationFile>True</GenerateDocumentationFile>
 
         <Title>IegTools.FluentSequencer</Title>
         <Version>5.0.0-alpha1</Version>
