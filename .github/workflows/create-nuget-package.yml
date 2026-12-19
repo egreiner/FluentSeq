@@ -46,16 +46,16 @@ jobs:
 
       - name: Test ${{ matrix.framework }}
         run: |
-          dotnet test
-          ./tests/UnitTestsFluentSeq/UnitTestsFluentSeq.csproj
-          --configuration Release
-          --verbosity normal
+          dotnet test \
+          ./tests/UnitTestsFluentSeq/UnitTestsFluentSeq.csproj \
+          --configuration Release \
+          --verbosity normal \
           --framework ${{ matrix.framework }}
           
-          dotnet test
-          ./tests/IntegrationTestsFluentSeq/IntegrationTestsFluentSeq.csproj
-          --configuration Release
-          --verbosity normal
+          dotnet test \
+          ./tests/IntegrationTestsFluentSeq/IntegrationTestsFluentSeq.csproj \
+          --configuration Release \
+          --verbosity normal \
           --framework ${{ matrix.framework }}
 
   pack-and-push:
