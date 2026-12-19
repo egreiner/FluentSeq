@@ -12,7 +12,6 @@
         <Version>5.0.0-alpha1</Version>
 
         <IsPackable>true</IsPackable>
-        <GeneratePackageOnBuild>true</GeneratePackageOnBuild>
         
         <RepositoryType>git</RepositoryType>
         <RepositoryUrl>https://codeberg.org/egreiner/FluentSeq</RepositoryUrl>
