@@ -64,8 +64,6 @@ jobs:
       
       - name: Pack project
         run: dotnet pack ${{ env.PROJECT_PATH }} 
-          --no-restore 
-          --no-build 
           --configuration Release 
           -p:PackageVersion=${{ steps.get_version.outputs.version }} 
           --output ${{ env.PACKAGE_OUTPUT_DIRECTORY }}
