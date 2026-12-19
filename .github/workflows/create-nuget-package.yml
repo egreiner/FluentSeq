@@ -12,15 +12,25 @@ env:
   NUGET_SOURCE_URL: 'https://api.nuget.org/v3/index.json'
   
 jobs:
-  build:
-
+  test:
     runs-on: ubuntu-latest
 
-    steps:
-      - uses: actions/checkout@v6.0.2
+    strategy:
+      fail-fast: false
+      matrix:
+        framework:
+          - net8.0
+          - net9.0
+          - net10.0
+          - net11.0
 
-      - name: Setup .NET SDKs for multi-targeting
-        uses: actions/setup-dotnet@v5.1.0
+    name: Test ${{ matrix.framework }}
+
+    steps:
+      - uses: actions/checkout@v6
+
+      - name: Setup .NET SDKs
+        uses: actions/setup-dotnet@v6
         with:
           dotnet-version: |
             8.0.x
@@ -28,20 +38,23 @@ jobs:
             10.0.x
             11.0.x
 
-      - name: Install dependencies
-        run: dotnet restore
+      - name: Check SDK
+        run: dotnet --version
 
-      - name: Build project
-        run: dotnet build --configuration Release --no-restore /p:TreatWarningsAsErrors=false
+      - name: Test ${{ matrix.framework }}
+        run: >
+          dotnet test
+          ./tests/UnitTestsFluentSeq/UnitTestsFluentSeq.csproj
+          --configuration Release
+          --verbosity normal
+          --framework ${{ matrix.framework }}
+          
+          dotnet test
+          ./tests/IntegrationTestsFluentSeq/IntegrationTestsFluentSeq.csproj
+          --configuration Release
+          --verbosity normal
+          --framework ${{ matrix.framework }}
 
-      - name: Static Code Analysis
-        run: dotnet tool install --global dotnet-analyzer && dotnet-analyzer analyze src
-        if: false # temporarily disable this step, there is more to be done here that this will work
-
-      - name: Test project
-        run: dotnet test --configuration Release --no-build --verbosity normal
-      
-      
       
       - name: Get Version
         uses: bbonkr/get-version-action@v1.3.1
@@ -50,7 +63,15 @@ jobs:
           project: ${{ env.PROJECT_PATH }}
       
       - name: Pack project
-        run: dotnet pack ${{ env.PROJECT_PATH }} --no-restore --no-build --configuration Release -p:PackageVersion=${{ steps.get_version.outputs.version }} --output ${{ env.PACKAGE_OUTPUT_DIRECTORY }}
+        run: dotnet pack ${{ env.PROJECT_PATH }} 
+          --no-restore 
+          --no-build 
+          --configuration Release 
+          -p:PackageVersion=${{ steps.get_version.outputs.version }} 
+          --output ${{ env.PACKAGE_OUTPUT_DIRECTORY }}
 
       - name: Push package
-        run: dotnet nuget push ${{ env.PACKAGE_OUTPUT_DIRECTORY }}/*.nupkg -k ${{ secrets.NUGET_OPEN_SOURCE }} -s ${{ env.NUGET_SOURCE_URL }} --skip-duplicate 
+        run: dotnet nuget push ${{ env.PACKAGE_OUTPUT_DIRECTORY }}/*.nupkg 
+          -k ${{ secrets.NUGET_OPEN_SOURCE }} 
+          -s ${{ env.NUGET_SOURCE_URL }} 
+          --skip-duplicate 

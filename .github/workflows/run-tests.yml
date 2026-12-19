@@ -5,7 +5,6 @@ on: [workflow_dispatch, push]
 permissions:
   contents: read
 
-
 jobs:
   test:
     runs-on: ubuntu-latest
@@ -38,6 +37,12 @@ jobs:
          
       - name: Test ${{ matrix.framework }}
         run: >
+          dotnet test
+          ./tests/UnitTestsFluentSeq/UnitTestsFluentSeq.csproj
+          --configuration Release
+          --verbosity normal
+          --framework ${{ matrix.framework }}
+          
           dotnet test
           ./tests/IntegrationTestsFluentSeq/IntegrationTestsFluentSeq.csproj
           --configuration Release
