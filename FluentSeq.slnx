@@ -4,8 +4,15 @@
   </Folder>
   <Folder Name="/GitHubActions/">
     <File Path=".github/workflows/create-nuget-package.yml" />
+    <File Path=".github/workflows/publish-nuget.yml" />
     <File Path=".github/workflows/run-tests.yml" />
     <File Path=".github/workflows/run_tests_for_windows.yml.disabled" />
+  </Folder>
+  <Folder Name="/SolutionFolder/">
+    <File Path="global.json" />
+    <File Path="LICENSE.txt" />
+    <File Path="readme-build.md" />
+    <File Path="README.md" />
   </Folder>
   <Project Path="src/FluentSeq/FluentSeq.csproj" />
   <Project Path="tests/IntegrationTestsFluentSeq/IntegrationTestsFluentSeq.csproj" />

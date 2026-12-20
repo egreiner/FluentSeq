@@ -9,7 +9,7 @@
         <UserSecretsId>940bf605-ef83-43f5-9f75-715291de7535</UserSecretsId>
 
         <Title>IegTools.FluentSequencer</Title>
-        <Version>5.0.0-alpha1</Version>
+        <Version>5.0.0-alpha2</Version>
 
         <IsPackable>true</IsPackable>
         
@@ -53,25 +53,4 @@
         <PackageReference Include="FluentValidation" Version="12.2.0" />
     </ItemGroup>
     
-    <ItemGroup>
-        <None Include="..\..\images\icon2.png">
-            <Pack>True</Pack>
-            <PackagePath>docs/</PackagePath>
-            <Link>icon2.png</Link>
-        </None>
-
-        <None Include="..\..\README.md">
-            <Pack>true</Pack>
-            <PackagePath>docs/</PackagePath>
-            <Link>README.md</Link>
-            <CopyToOutputDirectory>Always</CopyToOutputDirectory>
-        </None>
-
-        <None Include="..\..\LICENSE.txt">
-            <Pack>true</Pack>
-            <PackagePath>docs/</PackagePath>
-            <Link>LICENSE.txt</Link>
-            <CopyToOutputDirectory>Always</CopyToOutputDirectory>
-        </None>
-    </ItemGroup>
 </Project>

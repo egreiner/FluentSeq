@@ -1,8 +1,7 @@
-# FluentSeq
+# IegTools.FluentSequencer aka FluentSeq
 
-&nbsp; ![Github tests](https://github.com/egreiner/FluentSeq/actions/workflows/run-tests.yml/badge.svg)
-&nbsp; [![NuGet package](https://img.shields.io/nuget/v/FluentSeq.svg?logo=NuGet)](https://www.nuget.org/packages/FluentSeq)
-&nbsp; [![NuGet package](https://img.shields.io/nuget/dt/FluentSeq?logo=NuGet)](https://www.nuget.org/packages/FluentSeq)  
+&nbsp; [![NuGet package](https://img.shields.io/nuget/v/IegTools.FluentSequencer.svg?logo=NuGet)](https://www.nuget.org/packages/IegTools.FluentSequencer)
+&nbsp; [![NuGet package](https://img.shields.io/nuget/dt/IegTools.FluentSequencer?logo=NuGet)](https://www.nuget.org/packages/IegTools.FluentSequencer)  
 
 IegTools.FluentSequencer aka FluentSeq is the successor of [IegTools.Sequencer](https://github.com/egreiner/IegTools.Sequencer).
 
@@ -12,12 +11,8 @@ The NuGet package has been renamed to IegTools.FluentSequencer, internally every
 FluentSeq provides a fluent interface for creating easy-to-read sequences, 
 eliminating the need for lengthy if-else statements.  
 The library is written in C# 13 and multi-targets
-- .NET 8.0
-- .NET 9.0  
-- .NET 10.0 
-- .NET 11.0
+- .NET 8.0 - .NET 11.0
 - .NET Standard 2.0
-- removed .NET Standard 2.1 in v5.0.0
 
 
 The library allows you to configure:  
@@ -37,9 +32,8 @@ Test coverage is greater than 95%
 [Trigger](#trigger)  
 [Actions](#actions)  
 [Validation](#sequence-validation)  
-[Version Changes](#version-changes)  
-[Breaking Changes](#breaking-changes)  
-[Preview next Version v2.0](#preview-next-version-v2)  
+[Versions](#versions)  
+[Preview next Version v6.0](#preview-next-version-v60)  
 
 
 # Installation
@@ -262,14 +256,30 @@ Validation could be disabled:
 
 
 
-# Version Changes
+# Versions
 
-## Version 1.2.0
+## v5.0.0.0
+### Breaking
+
+- removed support for .NET Standard 2.1
+
+### Changes
+
+- add support for .NET 11.0
+- xunit.v3 v3.x -> v4.x
+- xunit.v3 v4.x -> Microsoft.Testing.Platform (MTP)
+
+
+## v1.2.0
+### Changes
+
 - Multi-Targeting to .NET 6.0 - .NET 9.0 and .NET Standard 2.0/2.1  
 - working on warnings regarding nullable reference types (for States)  
 
 
-## Version 1.1.0
+## v1.1.0
+### Changes
+
 - public Release of FluentSeq  
 
 
@@ -278,13 +288,11 @@ Validation could be disabled:
 
 
 
-# Breaking Changes
+# Preview next Version v6.0
 
-[Top 🠉](#table-of-contents)  
-
-
-
-# Preview next Version v2
+- add support for .NET 12.0
+- remove support for .NET 8.0 and .NET 9.0
+- update Nuget packages to latest versions
 
 
 [Top 🠉](#table-of-contents)  
